@@ -1,0 +1,57 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Environments
+.venv/
+venv/
+env/
+
+# Secrets
+.env
+*.pem
+
+# Data
+data/raw/*
+data/staging/*
+data/processed/*
+
+# Database files
+*.db
+*.sqlite
+*.sqlite3
+
+# Logs
+*.log
+
+# IDE
+.vscode/
+.idea/
+
+# Operating system
+.DS_Store
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Python virtual environments
+.python-version
+
+# Environment and credentials
+.env.*
+!.env.example
+
+# Large data and model files
+*.csv
+*.parquet
+*.pkl
+*.joblib
+*.model
+
+# Spark
+spark-warehouse/
+metastore_db/
+
+# OS
+.Trash-*
